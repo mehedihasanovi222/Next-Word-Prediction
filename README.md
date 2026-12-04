@@ -1,10 +1,10 @@
-# ✍️ Next Word Prediction Using LSTM
+# Next Word Prediction Using LSTM
 
 An interactive **Next Word Prediction** application built using **Deep Learning (LSTM)** and deployed with **Streamlit**. This project predicts the next word based on user input and can also generate a short sequence of text starting from a single word.
 
 ##  Live Demo
 
-# ✍️ Next Word Prediction Using LSTM
+#Next Word Prediction Using LSTM
 
 ### [Click Here to Open Live App](https://next-word-generator-prediction.streamlit.app/)
 
@@ -19,7 +19,7 @@ The application provides two main functionalities:
 1. **Next Word Prediction:** Predicts the next word based on a sentence or text provided by the user.
 2. **Sentence Generation:** Generates a short sequence of text starting from a single input word by repeatedly predicting the next word.
 
-## ✨ Features
+##  Features
 
 - Next Word Prediction from user-provided text.
 - Automatic text generation from a single starting word.
@@ -29,7 +29,7 @@ The application provides two main functionalities:
 - Input validation and error handling.
 - Pre-trained model and tokenizer loading for prediction.
 
-## 🧠 Model and Methodology
+## Model and Methodology
 
 The project uses a **Long Short-Term Memory (LSTM)** network, a type of Recurrent Neural Network (RNN) designed to learn sequential patterns in data.
 
@@ -49,7 +49,7 @@ The project uses a **Long Short-Term Memory (LSTM)** network, a type of Recurren
 4. The trained LSTM model predicts the next word.
 5. The predicted word is returned to the user.
 
-## 📊 Dataset
+##  Dataset
 
 The model was developed using a quote-based text dataset.
 
@@ -61,7 +61,7 @@ The model was developed using a quote-based text dataset.
 
 The text data was used for learning word sequences and language patterns.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -74,7 +74,7 @@ The text data was used for learning word sequences and language patterns.
 | Pickle | Saving and loading tokenizer and sequence settings |
 | Streamlit | Interactive web application |
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 Next-Word-Prediction/
@@ -96,7 +96,7 @@ Next-Word-Prediction/
 - `requirements.txt` — Required Python libraries.
 - `README.md` — Project documentation.
 
-## ⚙️ Installation and Setup
+##  Installation and Setup
 
 ### 1. Clone the Repository
 
@@ -124,7 +124,7 @@ streamlit run app.py
 
 The application will open in your browser.
 
-## 💻 How to Use
+## How to Use
 
 ### 1. Next Word Prediction
 
@@ -153,11 +153,11 @@ Example starting word:
 I
 ```
 
-## 🌐 Deployment
+## Deployment
 
 The application is deployed using **Streamlit Community Cloud** and the source code is hosted on GitHub.
 
-## 🎯 Learning Outcomes
+## Learning Outcomes
 
 Through this project, I gained practical experience in:
 
@@ -170,13 +170,13 @@ Through this project, I gained practical experience in:
 - Building interactive applications with Streamlit.
 - Deploying a Deep Learning application.
 
-## ⚠️ Limitations
+##  Limitations
 
 - Prediction quality depends on the training dataset and learned language patterns.
 - Generated text may not always be grammatically correct or contextually meaningful.
 - The application uses repeated next-word prediction for sentence generation.
 
-## 👨‍💻 Author
+##  Author
 
 **Mehedi Hasan**
 
