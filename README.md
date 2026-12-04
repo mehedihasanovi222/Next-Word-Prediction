@@ -2,13 +2,15 @@
 
 An interactive **Next Word Prediction** application built using **Deep Learning (LSTM)** and deployed with **Streamlit**. This project predicts the next word based on user input and can also generate a short sequence of text starting from a single word.
 
-## 🚀 Live Demo
+##  Live Demo
 
-🔗 **Streamlit App:** [Add Your Deployed Streamlit App Link Here]
+# ✍️ Next Word Prediction Using LSTM
+
+### [Click Here to Open Live App](https://next-word-generator-prediction.streamlit.app/)
 
 🔗 **GitHub Repository:** https://github.com/mehedihasanovi222/Next-Word-Prediction
 
-## 📌 Project Overview
+## Project Overview
 
 Next Word Prediction is a Natural Language Processing (NLP) application that uses a Long Short-Term Memory (LSTM) neural network to predict the most likely next word in a given text sequence.
 
